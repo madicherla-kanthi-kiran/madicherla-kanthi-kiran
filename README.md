@@ -1,6 +1,8 @@
 # Hi, I'm Madicherla Kanthi Kiran 👋
 
-### AI/ML Engineer · Computer Vision · GenAI · Full-Stack | VIT-AP M.Tech CSE 2027
+### AI/ML Engineer · Quantum Computing · Computer Vision · GenAI | VIT-AP M.Tech CSE 2027
+
+⚛️ Working at the intersection of **Quantum Computing + AI** — Quantum Fundamentals · Oracle OCI AI · WISER BQPhy
 
 📍 Bhopal, India · Open to a 1-year internship **Jul 2026–Jul 2027 (NOC)**
 
@@ -8,12 +10,13 @@
 
 ## About Me
 
-I'm an M.Tech CSE student at VIT-AP (2027) who likes building things end to end — training a model is only half the job, so I also build the API, the interface, and the deployment around it. Most of my work sits where computer vision, generative AI, and full-stack development meet: inspection systems that catch defects in real time, search tools that answer from your own documents, and small products people can actually open and use.
+I'm an M.Tech CSE student at VIT-AP (2027) working at the intersection of **Quantum Computing and AI**, alongside computer vision, generative AI, and full-stack development. My grounding in quantum comes from **Quantum Fundamentals**, **Oracle OCI AI**, and **WISER BQPhy**, and I bring that perspective to the AI systems I build. I also like building things end to end — training a model is only half the job, so I build the API, the interface, and the deployment around it: inspection systems that catch defects in real time, search tools that answer from your own documents, and small products people can actually open and use.
 
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
+- **Quantum + AI:** Quantum Computing fundamentals, Quantum Fundamentals, Oracle OCI AI, WISER BQPhy
 - **AI / ML:** Python, PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, CNNs, Computer Vision, Deep Learning
 - **GenAI:** LLMs, Prompt Engineering, RAG, LangChain, MCP
 - **Full-Stack:** React, Next.js, TypeScript, JavaScript, Node.js, Express, REST APIs, Tailwind CSS
@@ -36,6 +39,7 @@ Also built: Cloth Defect Detection, Lung Cancer Detection (**>90% accuracy**), a
 
 ## 🔭 What I Build
 
+- **Quantum Computing + AI** — Exploring where quantum methods meet machine learning, grounded in Quantum Fundamentals, Oracle OCI AI, and WISER BQPhy.
 - **Computer Vision** — Defect detection, medical imaging, and real-time inspection with deep learning and OpenCV.
 - **GenAI / RAG** — Retrieval-augmented search, document Q&A, and agent workflows connected to real tools through MCP.
 - **Full-Stack** — React / Next.js front ends with Node.js and Express APIs, deployed and usable, not just demos.
@@ -46,7 +50,7 @@ Also built: Cloth Defect Detection, Lung Cancer Detection (**>90% accuracy**), a
 
 - 🎓 **CGPA 8.5** — M.Tech CSE, VIT-AP (2027)
 - 🧩 **250+ DSA problems** solved across LeetCode & HackerRank
-- 🏅 **9 certificates** across AI/ML, GenAI, cloud, and development
+- 🏅 **9 certificates** across AI/ML, GenAI, cloud, and development — including Quantum Fundamentals, Oracle OCI AI, and WISER BQPhy
 - 🩺 **Lung cancer detection >90% accuracy** on medical imaging
 - 🌱 **Honeywell ECO: 19% energy saving** with EnergyPlus + MCP, **37/37 tests** passing
 
@@ -65,6 +69,6 @@ See the projects running here: **[kanthi-kiran.vercel.app/projects.html](https:/
 
 ## 💼 Availability
 
-I'm looking for a **1-year internship (Jul 2026–Jul 2027, with NOC)** in AI/ML, Computer Vision, GenAI, or Full-Stack roles — somewhere I can own real features and learn from a strong engineering team.
+I'm looking for a **1-year internship (Jul 2026–Jul 2027, with NOC)** in AI/ML, Quantum Computing, Computer Vision, GenAI, or Full-Stack roles — somewhere I can own real features and learn from a strong engineering team.
 
 📍 Preferred locations: **Hyderabad · Chennai · Bengaluru · Remote**
