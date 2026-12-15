@@ -20,7 +20,7 @@ I'm an M.Tech CSE student at VIT-AP (2027) building production-grade AI systems 
 - **Fabric Defect Detection** — Deep-learning based defect detection for fabric inspection.
 - **Air Canvas** — Gesture-controlled virtual drawing application using hand tracking.
 - **Ziptrrip Todo** — Full-stack task management application.
-- **Honeywell ECO Workflow** — Smart Product ECO (Engineering Change Order) workflow project.
+- **Eco-Loop Building Agents (Honeywell ECO)** — Building energy optimization with EnergyPlus + MCP, 19% energy saving, 37/37 tests.
 - **Portfolio** — Personal portfolio website: [kanthi-kiran.vercel.app](https://kanthi-kiran.vercel.app) ([source](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio))
 
 ## 🛠️ Skills
