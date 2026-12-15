@@ -1,74 +1,66 @@
 # Hi, I'm Madicherla Kanthi Kiran 👋
 
-### AI/ML Engineer · Quantum Computing · Computer Vision · GenAI | VIT-AP M.Tech CSE 2027
+**AI/ML & Computer Vision Engineer · GenAI, RAG & MCP Agent Builder · Quantum & Resilient Systems Developer**
 
-⚛️ Working at the intersection of **Quantum Computing + AI** — Quantum Fundamentals · Oracle OCI AI · WISER BQPhy
+> M.Tech Integrated CSE @ VIT-AP University (2022–2027) · **CGPA: 8.5/10** · **0 Backlogs**  
+> 🎯 **Open to 1-Year Engineering Internship (July 2026 – July 2027)** · College NOC Ready · **Hyderabad · Chennai · Bengaluru · Remote**
 
-📍 Bhopal, India · Open to a 1-year internship **Jul 2026–Jul 2027 (NOC)**
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-kanthi--kiran.vercel.app-0F2942?style=for-the-badge)](https://kanthi-kiran.vercel.app)
+[![8-Lab Workbench](https://img.shields.io/badge/Live_8--Lab_Workbench-Try_In_Browser-1D4ED8?style=for-the-badge)](https://kanthi-kiran.vercel.app/demo.html)
+[![Systems Catalog](https://img.shields.io/badge/18--System_Catalog-View_Architectures-0369A1?style=for-the-badge)](https://kanthi-kiran.vercel.app/projects.html)
+[![ATS Resume](https://img.shields.io/badge/ATS_Resume-PDF-047857?style=for-the-badge)](https://kanthi-kiran.vercel.app/resume.pdf)
 
-🌐 [Portfolio](https://kanthi-kiran.vercel.app) · 🚀 [Live Projects](https://kanthi-kiran.vercel.app/projects.html) · 📄 [Resume](https://kanthi-kiran.vercel.app/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/kanthi-kiran-04a02b25a)
+---
 
-## About Me
+## Core Engineering Pillars
 
-I'm an M.Tech CSE student at VIT-AP (2027) working at the intersection of **Quantum Computing and AI**, alongside computer vision, generative AI, and full-stack development. My grounding in quantum comes from **Quantum Fundamentals**, **Oracle OCI AI**, and **WISER BQPhy**, and I bring that perspective to the AI systems I build. I also like building things end to end — training a model is only half the job, so I build the API, the interface, and the deployment around it: inspection systems that catch defects in real time, search tools that answer from your own documents, and small products people can actually open and use.
+- **AI/ML & Computer Vision:** Hybrid medical imaging pipelines (Inception V3 + SMOTE + Random Forest), CNN textile defect inspection, and pure-Python 3×3 Sobel + Otsu + BFS localization.
+- **GenAI, RAG & Agent Orchestration:** Zero-API Okapi BM25 + TF-IDF + Reciprocal Rank Fusion (RRF), scaled dot-product Transformer attention, int8 quantized vector search, EnergyPlus + MCP agents, and cycle-safe async DAG runners.
+- **AppSec & Distributed Resilience:** Python AST SAST + Shannon entropy secret gates (`SARIF v2.1.0`), constant-time HMAC-SHA256 webhook verification with replay caching, strict CSP static architecture, sliding-window circuit breakers, and `O(1)` token-bucket rate limiters.
+- **Quantum Computing & Optimization:** Pure-Python 2-qubit statevector & noise channel simulation (Bell states, depolarizing/bit-flip) and exact vs Simulated Annealing vs 1-layer QAOA Max-Cut solvers.
 
-## 🛠️ Tech Stack
+---
+
+## Flagship Verified Projects
+
+| Project | Domain | Verified Impact & Engineering Proof | Links |
+|---|---|---|---|
+| **Eco-Loop Building Agents (`Honeywell_ECO`)** | MCP + Simulation | EnergyPlus thermal bridge + MCP multi-agent HVAC optimizer achieving **19% energy saving** · **37/37 tests passed** | [Repository](https://github.com/rockingkanthi12345-cell/Honeywell_ECO) |
+| **Early Lung Cancer Detection** | Medical CV | Inception V3 embeddings + SMOTE class balancing + Random Forest achieving **>90% accuracy** (ROC-AUC & F1 validated) | [Case Study](https://kanthi-kiran.vercel.app/projects.html) |
+| **8-Lab Live Engineering Workbench** | Interactive Web | Zero-backend, strict-CSP browser labs for RAG, Sobel CV, Quantum Bell/Noise, QUBO, AppSec, Rate Limiter, SmartATS DAG & Attention | [Launch Workbench](https://kanthi-kiran.vercel.app/demo.html) |
+| **Mini RAG Hybrid Search & Int8 Vector Index** | GenAI & IR | BM25 + TF-IDF + RRF (`ndcg@5 = 1.0`) + int8 scalar quantization (`6.4x` memory reduction, `0.99–1.0` recall@10) | [Portfolio Repo](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio) |
+| **AppSec Policy Gate & Webhook HMAC Gateway** | DevSecOps | Python AST SAST (`SEC001`–`SEC005`), Shannon entropy secret scan, HTTP header auditor, SARIF v2.1.0 + constant-time HMAC replay cache | [Scanner](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/appsec-policy-gate) |
+| **Circuit Breaker, Rate Limiter & Agent DAG** | Resilience | Thread-safe `CLOSED/OPEN/HALF_OPEN` breaker, monotonic `TokenBucket`, and `graphlib` cycle-safe async DAG runner with backoff & timeouts | [Systems Code](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/circuit-breaker) |
+| **Ziptrrip Todo Application** | Full-Stack Web | React + Node.js/Express RESTful CRUD task platform with modular UI state and endpoint validation | [Repository](https://github.com/rockingkanthi12345-cell/Ziptrrip-Todo-Application) |
+
+---
+
+## Verified Proof & Benchmarks
+
+- **74 / 74 Automated Tests Passing** across 25 standalone Python systems (`python -W error -m pytest tests projects/ai-resume-analyzer/test_analyze.py -v`)
+- **8 Deterministic Micro-Benchmarks** (`scripts/run_benchmarks.py` completing in `~95 ms` total)
+- **250+ DSA Problems Solved** across [LeetCode](https://leetcode.com/u/kanthikiran1234/) and [HackerRank](https://www.hackerrank.com/profile/kanthikiran_22m1)
+- **9 Verified Certificates** including Oracle OCI AI Foundations (2026), Quantum Fundamentals (Amaravati Quantum Valley · Qubitech · WISER), WISER Insider — BQPhy (2026), and Hashgraph Developer Course (2026)
+
+---
+
+## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-- **Quantum + AI:** Quantum Computing fundamentals, Quantum Fundamentals, Oracle OCI AI, WISER BQPhy
-- **AI / ML:** Python, PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, CNNs, Computer Vision, Deep Learning
-- **GenAI:** LLMs, Prompt Engineering, RAG, LangChain, MCP
-- **Full-Stack:** React, Next.js, TypeScript, JavaScript, Node.js, Express, REST APIs, Tailwind CSS
-- **Tools & Platforms:** Git, GitHub, Docker, Vercel, VS Code
-- **Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems
+- **Languages:** Python, Java, C++, TypeScript, JavaScript, SQL
+- **AI / ML & CV:** PyTorch, TensorFlow, OpenCV, YOLO, Inception V3, MediaPipe, Scikit-learn, SMOTE, Pandas
+- **GenAI & Retrieval:** RAG (Okapi BM25, TF-IDF, RRF), MCP Protocol, Int8 Vector Quantization, Scaled Dot-Product Attention
+- **Web, Backend & Databases:** React, Next.js, Node.js, Express, Python `HTTPServer` / REST JSON, MongoDB
+- **Security, Quantum & DevOps:** Strict CSP, Python AST SAST, SARIF v2.1.0, HMAC-SHA256, QUBO, QAOA, Simulated Annealing, Pytest, Git, GitHub Actions, Vercel
 
-## 🚀 Featured Projects
+---
 
-- **[Portfolio](https://kanthi-kiran.vercel.app)** ([source](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio)) — My personal portfolio with live project demos, resume, and certificates.
-- **[Eco-Loop Building Agents (Honeywell ECO)](https://github.com/rockingkanthi12345-cell/Honeywell_ECO)** — Building energy optimization with EnergyPlus + MCP, **19% energy saving**, **37/37 tests** passing.
-- **[Ziptrrip Todo](https://github.com/rockingkanthi12345-cell/Ziptrrip-Todo-Application)** — React + Node.js/Express task manager with REST APIs, search, filtering, priorities, and due dates.
-- **[Mini RAG Search](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/mini-rag-search)** — Document search that retrieves relevant passages and answers questions from your own files.
-- **[Fabric Defect Detector](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/defect-detector)** — Computer vision system for spotting defects in fabric during quality inspection.
-- **[AI Resume Analyzer](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/ai-resume-analyzer)** — Resume analysis tool that reviews content and highlights strengths and gaps.
-- **[Excel Cleaner](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects/excel-cleaner)** — Utility that cleans messy spreadsheets — duplicates, blanks, and inconsistent formats.
+## Connect & Explore
 
-📂 More projects: [projects folder](https://github.com/rockingkanthi12345-cell/kanthi-kiran-portfolio/tree/main/projects) · 🌐 Try them live: [kanthi-kiran.vercel.app/projects.html](https://kanthi-kiran.vercel.app/projects.html)
-
-Also built: Cloth Defect Detection, Lung Cancer Detection (**>90% accuracy**), and Air Canvas (gesture-controlled drawing).
-
-## 🔭 What I Build
-
-- **Quantum Computing + AI** — Exploring where quantum methods meet machine learning, grounded in Quantum Fundamentals, Oracle OCI AI, and WISER BQPhy.
-- **Computer Vision** — Defect detection, medical imaging, and real-time inspection with deep learning and OpenCV.
-- **GenAI / RAG** — Retrieval-augmented search, document Q&A, and agent workflows connected to real tools through MCP.
-- **Full-Stack** — React / Next.js front ends with Node.js and Express APIs, deployed and usable, not just demos.
-- **Automation** — Small, practical tools that remove repetitive work, from spreadsheet cleaning to energy optimization.
-- **Security** — Careful handling of inputs, data, and access in the products I build, with an interest in secure-by-default design.
-
-## 🏆 Achievements
-
-- 🎓 **CGPA 8.5** — M.Tech CSE, VIT-AP (2027)
-- 🧩 **250+ DSA problems** solved across LeetCode & HackerRank
-- 🏅 **9 certificates** across AI/ML, GenAI, cloud, and development — including Quantum Fundamentals, Oracle OCI AI, and WISER BQPhy
-- 🩺 **Lung cancer detection >90% accuracy** on medical imaging
-- 🌱 **Honeywell ECO: 19% energy saving** with EnergyPlus + MCP, **37/37 tests** passing
-
-## 🌐 Live Demo
-
-See the projects running here: **[kanthi-kiran.vercel.app/projects.html](https://kanthi-kiran.vercel.app/projects.html)**
-
-## 🔗 Connect With Me
-
-- 🌐 Portfolio: [kanthi-kiran.vercel.app](https://kanthi-kiran.vercel.app)
-- 📄 Resume: [kanthi-kiran.vercel.app/resume.pdf](https://kanthi-kiran.vercel.app/resume.pdf)
-- 💼 LinkedIn: [linkedin.com/in/kanthi-kiran-04a02b25a](https://www.linkedin.com/in/kanthi-kiran-04a02b25a)
-- 🧩 LeetCode: [leetcode.com/u/kanthikiran1234](https://leetcode.com/u/kanthikiran1234/)
-- 🏆 HackerRank: [hackerrank.com/profile/kanthikiran_22m1](https://www.hackerrank.com/profile/kanthikiran_22m1)
-- 🐙 GitHub: [github.com/rockingkanthi12345-cell](https://github.com/rockingkanthi12345-cell)
-
-## 💼 Availability
-
-I'm looking for a **1-year internship (Jul 2026–Jul 2027, with NOC)** in AI/ML, Quantum Computing, Computer Vision, GenAI, or Full-Stack roles — somewhere I can own real features and learn from a strong engineering team.
-
-📍 Preferred locations: **Hyderabad · Chennai · Bengaluru · Remote**
+- 🌐 **Portfolio:** [kanthi-kiran.vercel.app](https://kanthi-kiran.vercel.app)
+- 🧪 **8-Lab Live Workbench:** [kanthi-kiran.vercel.app/demo.html](https://kanthi-kiran.vercel.app/demo.html)
+- 📄 **ATS Resume PDF:** [kanthi-kiran.vercel.app/resume.pdf](https://kanthi-kiran.vercel.app/resume.pdf)
+- 💼 **LinkedIn:** [linkedin.com/in/kanthi-kiran-04a02b25a](https://www.linkedin.com/in/kanthi-kiran-04a02b25a)
+- 🧠 **LeetCode:** [leetcode.com/u/kanthikiran1234](https://leetcode.com/u/kanthikiran1234/) · **HackerRank:** [hackerrank.com/profile/kanthikiran_22m1](https://www.hackerrank.com/profile/kanthikiran_22m1)
+- ✉️ **Email:** `kanthikiran.22mis7234@vitapstudent.ac.in`
