@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>576 measured tests</b> across 16 repositories ·
+  <b>628 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -108,6 +108,13 @@ Mostly Python and TypeScript, from APIs to the interface.
   an architecture planner with cost/risk and lock-in notes, and
   Terraform + Kubernetes concept templates. Local only, no credentials.
   *Python stdlib · Terraform · Kubernetes · 32 tests*
+
+- **[CI/CD Lab](https://github.com/madicherla-kanthi-kiran/cicd-lab)** —
+  eight-stage pipeline simulator (plan to monitor), GitHub Actions
+  workflow generator/validator, Docker/Kubernetes/Terraform/ArgoCD
+  concept manifests, quality gates, rollback planning and
+  DORA-style delivery metrics. Local only, no credentials.
+  *Python stdlib · GitHub Actions · Docker · Kubernetes · 52 tests*
 
 - **[DSA Practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)** —
   tested data-structures and algorithms practice organised by
