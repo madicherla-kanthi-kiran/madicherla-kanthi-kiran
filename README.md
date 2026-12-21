@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>678 measured tests</b> across 17 repositories ·
+  <b>690 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -56,7 +56,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
   planner, decider and safety gate for agent tasks, with provider
   fallback, dry-run previews and an audit log.
-  *Python · 132 tests · CI*
+  *Python · 144 tests · CI*
 
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
