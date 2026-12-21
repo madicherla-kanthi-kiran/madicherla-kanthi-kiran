@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>495 measured tests</b> across 14 repositories ·
+  <b>522 measured tests</b> across 14 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -43,8 +43,9 @@ Mostly Python and TypeScript, from APIs to the interface.
 
 - **[DevFlow Platform](https://github.com/madicherla-kanthi-kiran/devflow-platform)** —
   real-time collaboration board over WebSockets: presence, comments,
-  notifications, calendar.
-  *FastAPI · WebSockets · React/TypeScript · 5 tests*
+  notifications, calendar, plus a dependency-scheduling engine with
+  critical path, slack, WIP limits and Monte Carlo finish forecasts.
+  *FastAPI · WebSockets · React/TypeScript · 32 tests*
 
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
   planner, decider and safety gate for agent tasks, with provider
