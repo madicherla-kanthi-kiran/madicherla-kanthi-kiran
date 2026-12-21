@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>522 measured tests</b> across 14 repositories ·
+  <b>544 measured tests</b> across 15 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -30,6 +30,12 @@ Mostly Python and TypeScript, from APIs to the interface.
 ---
 
 ## Flagship projects
+
+- **[Elite Agent Lab](https://github.com/madicherla-kanthi-kiran/elite-agent-lab)** —
+  planner/executor/critic orchestration with budgets and loop detection,
+  RAG retrieval evaluation (recall@k, MRR, nDCG), episodic memory and
+  guardrails. Standard library only, deterministic.
+  *Python · 22 tests*
 
 - **[Nexus AI Workspace](https://github.com/madicherla-kanthi-kiran/nexus-ai-workspace)** —
   multi-tenant RAG workspace: hybrid BM25 + vector search with rank
