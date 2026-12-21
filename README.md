@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>628 measured tests</b> across 17 repositories ·
+  <b>668 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -35,7 +35,7 @@ Mostly Python and TypeScript, from APIs to the interface.
   planner/executor/critic orchestration with budgets and loop detection,
   RAG retrieval evaluation (recall@k, MRR, nDCG), episodic memory and
   guardrails. Standard library only, deterministic.
-  *Python · 22 tests*
+  *Python · 28 tests*
 
 - **[Nexus AI Workspace](https://github.com/madicherla-kanthi-kiran/nexus-ai-workspace)** —
   multi-tenant RAG workspace: hybrid BM25 + vector search with rank
@@ -56,27 +56,27 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
   planner, decider and safety gate for agent tasks, with provider
   fallback, dry-run previews and an audit log.
-  *Python · 126 tests · CI*
+  *Python · 132 tests · CI*
 
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
   applications, assessments and deadlines.
-  *Python stdlib · 11 tests · CI*
+  *Python stdlib · 16 tests · CI*
 
 - **[Trending Lab 2026](https://github.com/madicherla-kanthi-kiran/trending-lab-2026)** —
   six stdlib mini-systems: MCP-style tool calling, agentic RAG
   evaluation, edge vision, Kubernetes scanning, drift and quantum hybrid.
-  *Python stdlib · 19 tests · CI*
+  *Python stdlib · 25 tests · CI*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
   cache, HTTP API and recall/MRR evaluation.
-  *Python · 41 tests · CI*
+  *Python · 46 tests · CI*
 
 - **[Cloud-Native Platform](https://github.com/madicherla-kanthi-kiran/cloud-native-platform)** —
   FastAPI service with health, readiness and metrics endpoints,
   packaged for Docker Compose, Kubernetes, Helm and Terraform.
-  *FastAPI · Docker · Kubernetes · Helm · Terraform · 27 tests · CI*
+  *FastAPI · Docker · Kubernetes · Helm · Terraform · 33 tests · CI*
 
 - **[MLOps Drift Gate](https://github.com/madicherla-kanthi-kiran/mlops-drift-gate)** —
   PSI/KS drift checks, a model registry, a promotion gate and an
@@ -107,7 +107,7 @@ Mostly Python and TypeScript, from APIs to the interface.
   AWS, Azure and GCP compared side by side: a 24-service catalog,
   an architecture planner with cost/risk and lock-in notes, and
   Terraform + Kubernetes concept templates. Local only, no credentials.
-  *Python stdlib · Terraform · Kubernetes · 32 tests*
+  *Python stdlib · Terraform · Kubernetes · 38 tests*
 
 - **[CI/CD Lab](https://github.com/madicherla-kanthi-kiran/cicd-lab)** —
   eight-stage pipeline simulator (plan to monitor), GitHub Actions
