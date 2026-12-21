@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>668 measured tests</b> across 17 repositories ·
+  <b>678 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -118,8 +118,8 @@ Mostly Python and TypeScript, from APIs to the interface.
 
 - **[DSA Practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)** —
   tested data-structures and algorithms practice organised by
-  pattern: 50 problems in Python, 12 also in C++.
-  *Python · C++ · 50 tests*
+  pattern: 60 problems in Python, 12 also in C++.
+  *Python · C++ · 60 tests*
 
 Each repository has a README covering the problem, the architecture
 and how to run it. I would rather show a small system that runs and
@@ -148,7 +148,7 @@ is tested than a long list of tools I have only read about.
   [portfolio](https://kanthi-kiran.vercel.app)
 - DSA practice in the open:
   [dsa-practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)
-  (50 tested problems by pattern, growing) ·
+  (60 tested problems by pattern, growing) ·
   [LeetCode](https://leetcode.com/u/kanthikiran1234/) ·
   [HackerRank](https://www.hackerrank.com/profile/kanthikiran_22m1)
 
