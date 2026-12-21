@@ -123,7 +123,7 @@ is tested than a long list of tools I have only read about.
   Qubitech / WISER (2025–2026)
 - WISER Insider (BQPhy) · Oracle OCI AI Foundations ·
   Hashgraph Developer course
-- Wix Academy Optimization · CSI VIT-AP Web Development
+- WISER Summer Program — Optimization · CSI VIT-AP Web Development
 - Nine certificates in total, listed on the
   [portfolio](https://kanthi-kiran.vercel.app)
 - DSA practice in the open:
