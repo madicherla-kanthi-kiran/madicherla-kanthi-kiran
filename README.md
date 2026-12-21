@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>418 measured tests</b> across 13 repositories ·
+  <b>445 measured tests</b> across 13 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -47,30 +47,29 @@ Mostly Python and TypeScript, from APIs to the interface.
   *FastAPI · WebSockets · React/TypeScript · 5 tests*
 
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
-  planner, router, guardrails and approval gate, with hybrid
-  retrieval, critic debate, observability, resilience and parallel DAG scheduling.
-  *Python · 115 tests · CI*
+  planner, decider and safety gate for agent tasks, with provider
+  fallback, dry-run previews and an audit log.
+  *Python · 126 tests · CI*
 
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
-  applications, assessments and deadlines, privacy-stripped output.
-  *Python stdlib · 11 tests*
+  applications, assessments and deadlines.
+  *Python stdlib · 11 tests · CI*
 
 - **[Trending Lab 2026](https://github.com/madicherla-kanthi-kiran/trending-lab-2026)** —
   six stdlib mini-systems: MCP-style tool calling, agentic RAG
-  evaluation, edge vision profiling, Kubernetes risk scanning,
-  data quality/drift and quantum-classical hybrid.
-  *Python stdlib · 19 tests*
+  evaluation, edge vision, Kubernetes scanning, drift and quantum hybrid.
+  *Python stdlib · 19 tests · CI*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
   cache, HTTP API and recall/MRR evaluation.
-  *Python · 32 tests · CI*
+  *Python · 41 tests · CI*
 
 - **[Cloud-Native Platform](https://github.com/madicherla-kanthi-kiran/cloud-native-platform)** —
   FastAPI service with health, readiness and metrics endpoints,
   packaged for Docker Compose, Kubernetes, Helm and Terraform.
-  *FastAPI · Docker · Kubernetes · Helm · Terraform · 20 tests · CI*
+  *FastAPI · Docker · Kubernetes · Helm · Terraform · 27 tests · CI*
 
 - **[MLOps Drift Gate](https://github.com/madicherla-kanthi-kiran/mlops-drift-gate)** —
   PSI/KS drift checks, a model registry, a promotion gate and an
