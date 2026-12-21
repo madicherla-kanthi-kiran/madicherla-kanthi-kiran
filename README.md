@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>445 measured tests</b> across 13 repositories ·
+  <b>495 measured tests</b> across 14 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -96,6 +96,11 @@ Mostly Python and TypeScript, from APIs to the interface.
   Node.js/Express API.
   *React · Node.js · Express · SQLite · 7 tests*
 
+- **[DSA Practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)** —
+  tested data-structures and algorithms practice organised by
+  pattern: 50 problems in Python, 12 also in C++.
+  *Python · C++ · 50 tests*
+
 Each repository has a README covering the problem, the architecture
 and how to run it. I would rather show a small system that runs and
 is tested than a long list of tools I have only read about.
@@ -121,8 +126,10 @@ is tested than a long list of tools I have only read about.
 - Wix Academy Optimization · CSI VIT-AP Web Development
 - Nine certificates in total, listed on the
   [portfolio](https://kanthi-kiran.vercel.app)
-- 250+ DSA problems across
-  [LeetCode](https://leetcode.com/u/kanthikiran1234/) and
+- DSA practice in the open:
+  [dsa-practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)
+  (50 tested problems by pattern, growing) ·
+  [LeetCode](https://leetcode.com/u/kanthikiran1234/) ·
   [HackerRank](https://www.hackerrank.com/profile/kanthikiran_22m1)
 
 ## Contact
