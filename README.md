@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>388 measured tests</b> across 11 repositories ·
+  <b>399 measured tests</b> across 12 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -50,6 +50,11 @@ Mostly Python and TypeScript, from APIs to the interface.
   planner, router, guardrails and approval gate, with hybrid
   retrieval, critic debate, observability, resilience and parallel DAG scheduling.
   *Python · 115 tests · CI*
+
+- **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
+  local read-only dashboard and ranked next-action engine for
+  applications, assessments and deadlines, privacy-stripped output.
+  *Python stdlib · 11 tests*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
