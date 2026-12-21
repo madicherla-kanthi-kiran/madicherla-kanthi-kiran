@@ -1,82 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="Madicherla Kanthi Kiran — AI/ML, computer vision, retrieval and quantum computing">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-label="Madicherla Kanthi Kiran — AI/ML, computer vision, retrieval and quantum computing. VIT-AP M.Tech Integrated CSE 2027.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050814"/>
-      <stop offset="0.55" stop-color="#0f172a"/>
-      <stop offset="1" stop-color="#17153b"/>
+      <stop offset="0" stop-color="#060b1d"/>
+      <stop offset="0.6" stop-color="#0b1530"/>
+      <stop offset="1" stop-color="#101b3d"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.5" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.28" r="0.48">
-      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#050814" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.88" cy="0.12" r="0.55">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#060b1d" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect width="960" height="260" rx="20" fill="url(#bg)"/>
-  <rect width="960" height="260" rx="20" fill="url(#grid)"/>
-  <rect width="960" height="260" rx="20" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="958.5" height="258.5" rx="19.25" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect width="880" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="880" height="330" rx="22" fill="url(#grid)"/>
+  <rect width="880" height="330" rx="22" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="328.5" rx="21.25" fill="none" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5"/>
 
-  <rect x="52" y="42" width="84" height="4" rx="2" fill="url(#accent)">
-    <animate attributeName="width" values="84;180;84" dur="6s" repeatCount="indefinite"/>
+  <!-- subtle node motif, top right -->
+  <g stroke="#38bdf8" stroke-opacity="0.30" stroke-width="1.4" fill="none">
+    <path d="M700 62 L768 40 L824 82 L788 138 L716 128 Z"/>
+    <path d="M700 62 L788 138"/>
+    <path d="M768 40 L716 128"/>
+  </g>
+  <g>
+    <circle cx="700" cy="62" r="6" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="768" cy="40" r="5" fill="#818cf8">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="824" cy="82" r="6" fill="#2dd4bf">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="788" cy="138" r="5" fill="#60a5fa">
+      <animate attributeName="opacity" values="1;0.45;1" dur="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="716" cy="128" r="5.5" fill="#a78bfa">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <rect x="48" y="44" width="96" height="5" rx="2.5" fill="url(#accent)">
+    <animate attributeName="width" values="96;168;96" dur="6s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="52" y="98" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">Madicherla Kanthi Kiran</text>
+  <text x="48" y="116" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="47" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">Madicherla Kanthi Kiran</text>
 
-  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
-    <text x="52" y="136" opacity="1">AI/ML and computer vision systems
-      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.28;0.34;0.94;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="52" y="136" opacity="0">Retrieval, RAG and agent orchestration
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.4;0.61;0.67;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="52" y="136" opacity="0">Quantum computing fundamentals · VIT-AP CSE 2027
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.67;0.73;0.94;1" dur="12s" repeatCount="indefinite"/>
-    </text>
+  <text x="48" y="162" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#7dd3fc">AI/ML · Computer Vision · Retrieval · Quantum</text>
+  <text x="48" y="200" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="500" fill="#cbd5e1">VIT-AP M.Tech Integrated CSE ’27 — systems that run, tested, live</text>
+
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">
+    <rect x="48" y="238" width="252" height="44" rx="22" fill="#0b1530" fill-opacity="0.85" stroke="#2dd4bf" stroke-opacity="0.55"/>
+    <text x="174" y="267" text-anchor="middle" fill="#5eead4">319 tests · CI green</text>
+
+    <rect x="320" y="238" width="252" height="44" rx="22" fill="#0b1530" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="446" y="267" text-anchor="middle" fill="#7dd3fc">CGPA 8.5 · no backlogs</text>
+
+    <rect x="592" y="238" width="240" height="44" rx="22" fill="#0b1530" fill-opacity="0.85" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="712" y="267" text-anchor="middle" fill="#c4b5fd">Internship Jul ’26–’27</text>
   </g>
-
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="600">
-    <rect x="52" y="168" width="188" height="32" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.45"/>
-    <text x="146" y="188.5" text-anchor="middle" fill="#7dd3fc">11 project repositories</text>
-
-    <rect x="252" y="168" width="188" height="32" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#34d399" stroke-opacity="0.45"/>
-    <text x="346" y="188.5" text-anchor="middle" fill="#6ee7b7">300+ automated tests</text>
-
-    <rect x="452" y="168" width="214" height="32" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#a78bfa" stroke-opacity="0.45"/>
-    <text x="559" y="188.5" text-anchor="middle" fill="#c4b5fd">VIT-AP CSE · CGPA 8.5/10</text>
-  </g>
-
-  <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.3" fill="none">
-    <path d="M754 78 L818 52 L886 88 L852 154 L778 148 Z"/>
-    <path d="M754 78 L852 154"/>
-    <path d="M818 52 L778 148"/>
-    <path d="M886 88 L778 148"/>
-  </g>
-
-  <g>
-    <circle cx="754" cy="78" r="5.5" fill="#38bdf8">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="818" cy="52" r="4.5" fill="#818cf8">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="886" cy="88" r="5.5" fill="#34d399">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="852" cy="154" r="4.5" fill="#60a5fa">
-      <animate attributeName="opacity" values="1;0.4;1" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="778" cy="148" r="5" fill="#a78bfa">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.9s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <text x="52" y="232" font-family="ui-monospace, Consolas, monospace" font-size="11.5" fill="#64748b">github.com/madicherla-kanthi-kiran · kanthi-kiran.vercel.app · Open to a one-year internship (Jul 2026–Jul 2027)</text>
 </svg>
