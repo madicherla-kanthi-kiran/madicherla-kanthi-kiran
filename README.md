@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>399 measured tests</b> across 12 repositories ·
+  <b>418 measured tests</b> across 13 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -55,6 +55,12 @@ Mostly Python and TypeScript, from APIs to the interface.
   local read-only dashboard and ranked next-action engine for
   applications, assessments and deadlines, privacy-stripped output.
   *Python stdlib · 11 tests*
+
+- **[Trending Lab 2026](https://github.com/madicherla-kanthi-kiran/trending-lab-2026)** —
+  six stdlib mini-systems: MCP-style tool calling, agentic RAG
+  evaluation, edge vision profiling, Kubernetes risk scanning,
+  data quality/drift and quantum-classical hybrid.
+  *Python stdlib · 19 tests*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
