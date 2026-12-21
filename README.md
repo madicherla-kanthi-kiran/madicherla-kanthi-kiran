@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>544 measured tests</b> across 15 repositories ·
+  <b>576 measured tests</b> across 16 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -102,6 +102,12 @@ Mostly Python and TypeScript, from APIs to the interface.
   full-stack task application with a React front end and a
   Node.js/Express API.
   *React · Node.js · Express · SQLite · 7 tests*
+
+- **[Multi-Cloud Lab](https://github.com/madicherla-kanthi-kiran/multi-cloud-lab)** —
+  AWS, Azure and GCP compared side by side: a 24-service catalog,
+  an architecture planner with cost/risk and lock-in notes, and
+  Terraform + Kubernetes concept templates. Local only, no credentials.
+  *Python stdlib · Terraform · Kubernetes · 32 tests*
 
 - **[DSA Practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)** —
   tested data-structures and algorithms practice organised by
