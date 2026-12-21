@@ -58,7 +58,7 @@
 
   <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600">
     <rect x="48" y="238" width="252" height="44" rx="22" fill="#0b1530" fill-opacity="0.85" stroke="#2dd4bf" stroke-opacity="0.55"/>
-    <text x="174" y="267" text-anchor="middle" fill="#5eead4">319 tests · CI green</text>
+    <text x="174" y="267" text-anchor="middle" fill="#5eead4">388 tests · CI green</text>
 
     <rect x="320" y="238" width="252" height="44" rx="22" fill="#0b1530" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.55"/>
     <text x="446" y="267" text-anchor="middle" fill="#7dd3fc">CGPA 8.5 · no backlogs</text>

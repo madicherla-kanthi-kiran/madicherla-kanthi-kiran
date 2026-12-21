@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>319 measured tests</b> across 11 repositories ·
+  <b>388 measured tests</b> across 11 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -47,9 +47,9 @@ Mostly Python and TypeScript, from APIs to the interface.
   *FastAPI · WebSockets · React/TypeScript · 5 tests*
 
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
-  planner, decider and safety gate for agent tasks, with provider
-  fallback, dry-run previews and an audit log.
-  *Python · 46 tests · CI*
+  planner, router, guardrails and approval gate, with hybrid
+  retrieval, critic debate, observability, resilience and parallel DAG scheduling.
+  *Python · 115 tests · CI*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
