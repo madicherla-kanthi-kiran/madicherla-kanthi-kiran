@@ -5,7 +5,7 @@
 **AI/ML · Computer Vision · Retrieval · Quantum** —
 I build small systems that run, are tested, and have live demos.
 
-VIT-AP M.Tech Integrated CSE (2022–2027), CGPA 8.5/10, no backlogs.
+VIT-AP M.Tech Integrated CSE (2022–2027), CGPA 8.47/10, no backlogs.
 Mostly Python and TypeScript, from APIs to the interface.
 
 > **Open to a one-year engineering internship, July 2026 – July 2027**
@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>690 measured tests</b> across 17 repositories ·
+  <b>799 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -35,7 +35,7 @@ Mostly Python and TypeScript, from APIs to the interface.
   planner/executor/critic orchestration with budgets and loop detection,
   RAG retrieval evaluation (recall@k, MRR, nDCG), episodic memory and
   guardrails. Standard library only, deterministic.
-  *Python · 28 tests*
+  *Python · 48 tests*
 
 - **[Nexus AI Workspace](https://github.com/madicherla-kanthi-kiran/nexus-ai-workspace)** —
   multi-tenant RAG workspace: hybrid BM25 + vector search with rank
@@ -56,7 +56,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
   planner, decider and safety gate for agent tasks, with provider
   fallback, dry-run previews and an audit log.
-  *Python · 144 tests · CI*
+  *Python · 149 tests · CI*
 
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
@@ -71,22 +71,22 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion, a query
   cache, HTTP API and recall/MRR evaluation.
-  *Python · 46 tests · CI*
+  *Python · 78 tests · CI*
 
 - **[Cloud-Native Platform](https://github.com/madicherla-kanthi-kiran/cloud-native-platform)** —
   FastAPI service with health, readiness and metrics endpoints,
   packaged for Docker Compose, Kubernetes, Helm and Terraform.
-  *FastAPI · Docker · Kubernetes · Helm · Terraform · 33 tests · CI*
+  *FastAPI · Docker · Kubernetes · Helm · Terraform · 45 tests · CI*
 
 - **[MLOps Drift Gate](https://github.com/madicherla-kanthi-kiran/mlops-drift-gate)** —
   PSI/KS drift checks, a model registry, a promotion gate and an
   audit log.
-  *Python · 37 tests · CI*
+  *Python · 53 tests · CI*
 
 - **[Quantum Optimizer Lab](https://github.com/madicherla-kanthi-kiran/quantum-optimizer-lab)** —
   QUBO optimisation checked against brute force, MaxCut mapping,
   Grover and VQE simulation.
-  *Python · 35 tests · CI*
+  *Python · 44 tests · CI*
 
 - **[Eco-Loop Building Agents](https://github.com/madicherla-kanthi-kiran/Honeywell_ECO)** —
   EnergyPlus building simulation with an MCP interface, comfort
@@ -118,8 +118,8 @@ Mostly Python and TypeScript, from APIs to the interface.
 
 - **[DSA Practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)** —
   tested data-structures and algorithms practice organised by
-  pattern: 60 problems in Python, 12 also in C++.
-  *Python · C++ · 60 tests*
+  pattern: 75 problems in Python, 15 also in C++.
+  *Python · C++ · 75 tests*
 
 Each repository has a README covering the problem, the architecture
 and how to run it. I would rather show a small system that runs and
@@ -148,7 +148,7 @@ is tested than a long list of tools I have only read about.
   [portfolio](https://kanthi-kiran.vercel.app)
 - DSA practice in the open:
   [dsa-practice](https://github.com/madicherla-kanthi-kiran/dsa-practice)
-  (60 tested problems by pattern, growing) ·
+  (75 tested problems by pattern, growing) ·
   [LeetCode](https://leetcode.com/u/kanthikiran1234/) ·
   [HackerRank](https://www.hackerrank.com/profile/kanthikiran_22m1)
 
