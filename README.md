@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>799 measured tests</b> across 17 repositories ·
+  <b>844 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -34,8 +34,9 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[Elite Agent Lab](https://github.com/madicherla-kanthi-kiran/elite-agent-lab)** —
   planner/executor/critic orchestration with budgets and loop detection,
   RAG retrieval evaluation (recall@k, MRR, nDCG), episodic memory and
-  guardrails. Standard library only, deterministic.
-  *Python · 48 tests*
+  guardrails, plus an OWASP LLM Top 10 checklist scanner.
+  Standard library only, deterministic.
+  *Python · 65 tests*
 
 - **[Nexus AI Workspace](https://github.com/madicherla-kanthi-kiran/nexus-ai-workspace)** —
   multi-tenant RAG workspace: hybrid BM25 + vector search with rank
@@ -55,8 +56,9 @@ Mostly Python and TypeScript, from APIs to the interface.
 
 - **[AI Agent Orchestrator](https://github.com/madicherla-kanthi-kiran/ai-agent-orchestrator)** —
   planner, decider and safety gate for agent tasks, with provider
-  fallback, dry-run previews and an audit log.
-  *Python · 149 tests · CI*
+  fallback, dry-run previews, an audit log and an identity-aware
+  MCP-style tool gateway with per-identity allowlists and rate limits.
+  *Python · 164 tests · CI*
 
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
@@ -69,9 +71,9 @@ Mostly Python and TypeScript, from APIs to the interface.
   *Python stdlib · 25 tests · CI*
 
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
-  hybrid TF-IDF + vector search with reciprocal rank fusion, a query
-  cache, HTTP API and recall/MRR evaluation.
-  *Python · 78 tests · CI*
+  hybrid TF-IDF + vector search with reciprocal rank fusion and an
+  opt-in BM25 rerank, a query cache, HTTP API and recall/MRR evaluation.
+  *Python · 91 tests · CI*
 
 - **[Cloud-Native Platform](https://github.com/madicherla-kanthi-kiran/cloud-native-platform)** —
   FastAPI service with health, readiness and metrics endpoints,
