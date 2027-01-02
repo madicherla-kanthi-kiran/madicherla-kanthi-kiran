@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>857 measured tests</b> across 17 repositories ·
+  <b>865 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
