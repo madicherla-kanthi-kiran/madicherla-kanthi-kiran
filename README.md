@@ -5,7 +5,7 @@
 **AI/ML · Computer Vision · Retrieval · Quantum** —
 I build small systems that run, are tested, and have live demos.
 
-VIT-AP M.Tech Integrated CSE (2022–2027), CGPA 8.47/10, no backlogs.
+VIT-AP M.Tech Integrated CSE (2022–2027), CGPA 8.52/10, no backlogs.
 Mostly Python and TypeScript, from APIs to the interface.
 
 > **Open to a one-year engineering internship, July 2026 – July 2027**
