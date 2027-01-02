@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>844 measured tests</b> across 17 repositories ·
+  <b>850 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -73,7 +73,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[RAG Search Engine](https://github.com/madicherla-kanthi-kiran/rag-search-engine)** —
   hybrid TF-IDF + vector search with reciprocal rank fusion and an
   opt-in BM25 rerank, a query cache, HTTP API and recall/MRR evaluation.
-  *Python · 91 tests · CI*
+  *Python · 97 tests · CI*
 
 - **[Cloud-Native Platform](https://github.com/madicherla-kanthi-kiran/cloud-native-platform)** —
   FastAPI service with health, readiness and metrics endpoints,
