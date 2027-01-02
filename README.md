@@ -21,7 +21,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 </p>
 
 <p align="center">
-  <b>850 measured tests</b> across 17 repositories ·
+  <b>857 measured tests</b> across 17 repositories ·
   <b>CI green</b> on the flagships ·
   <b>live demos</b> you can open ·
   <b>one-page resume</b>
@@ -63,7 +63,7 @@ Mostly Python and TypeScript, from APIs to the interface.
 - **[Career Intelligence](https://github.com/madicherla-kanthi-kiran/career-intelligence)** —
   local read-only dashboard and ranked next-action engine for
   applications, assessments and deadlines.
-  *Python stdlib · 16 tests · CI*
+  *Python stdlib · 23 tests · CI*
 
 - **[Trending Lab 2026](https://github.com/madicherla-kanthi-kiran/trending-lab-2026)** —
   six stdlib mini-systems: MCP-style tool calling, agentic RAG
